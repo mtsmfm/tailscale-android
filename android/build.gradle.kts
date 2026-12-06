@@ -50,7 +50,11 @@ android {
   namespace = "com.tailscale.ipn"
 
   buildTypes {
-    debug { manifestPlaceholders["leanbackRequired"] = isTV() }
+    debug {
+      manifestPlaceholders["leanbackRequired"] = isTV()
+      // Installs next to the store app.
+      applicationIdSuffix = ".dev"
+    }
 
     release {
       manifestPlaceholders["leanbackRequired"] = isTV()

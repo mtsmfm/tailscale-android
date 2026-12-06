@@ -92,3 +92,5 @@ require (
 	golang.zx2c4.com/wireguard/windows v1.0.1 // indirect
 	gvisor.dev/gvisor v0.0.0-20261117040555-0303b2605d5e // indirect
 )
+
+replace github.com/tailscale/wireguard-go => github.com/mtsmfm/wireguard-go v0.0.0-20261207161652-e99dbfd932b1
